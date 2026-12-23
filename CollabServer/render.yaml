@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: rrthingamajig-collab
+    runtime: docker
+    plan: free
+    dockerContext: .
+    dockerfilePath: ./Dockerfile
