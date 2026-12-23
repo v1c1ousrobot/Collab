@@ -3,5 +3,5 @@ services:
     name: rrthingamajig-collab
     runtime: docker
     plan: free
-    dockerContext: .
-    dockerfilePath: ./Dockerfile
+    dockerContext: ./CollabServer
+    dockerfilePath: ./CollabServer/Dockerfile
